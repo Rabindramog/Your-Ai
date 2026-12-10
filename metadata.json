@@ -1,0 +1,6 @@
+{
+  "name": "YourAI",
+  "description": "All-in-one AI subscription workspace for conversational AI, studio image generation, and cinematic video creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
